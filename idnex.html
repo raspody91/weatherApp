@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Weather App</h1>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter city..."
+        >
+
+        <select id="unitSelect">
+            <option value="metric">°C</option>
+            <option value="imperial">°F</option>
+            <option value="standard">K</option>
+        </select>
+
+        <button id="searchBtn">
+            Search
+        </button>
+
+    </div>
+
+    <div class="weather-card">
+
+        <h2 id="cityName">Your city</h2>
+
+        <p id="country">Country</p>
+
+        <div class="temperature">
+
+            <span id="temp">0</span>
+
+            <span id="tempUnit">metric</span>
+
+        </div>
+
+        <p id="description">
+            clear sky?
+        </p>
+
+        <div class="details">
+
+            <div class="detail">
+
+                <h4>Wind Speed</h4>
+
+                <p>
+
+                    <span id="windSpeed">Enter your city first</span>
+
+                    <span id="metricWind">Enter your city first</span>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+</body>
+</html>
